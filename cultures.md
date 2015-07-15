@@ -1,6 +1,6 @@
 **Nilotic Cultures:**
 
-1. [Ateker`](https://github.com/fischyk/cattle-lords/wiki/ateker)
+1. [Ateker](https://github.com/fischyk/cattle-lords/wiki/ateker)
 
 1. [Maasai](https://github.com/fischyk/cattle-lords/wiki/maasai)
 

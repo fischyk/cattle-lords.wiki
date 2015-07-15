@@ -1,4 +1,4 @@
-Welcome to the Cattle Lords Wiki! Here are details on the upcoming mod for _Crusader Kings II_ (_Horse Lords_ Expansion).
+Welcome to the Cattle Lords Wiki! Here are details on the upcoming mod for **Crusader Kings II** (_Horse Lords_ Expansion).
 
 
 **Cultures:**

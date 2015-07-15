@@ -26,16 +26,16 @@ Welcome to the Cattle Lords Wiki! Here are details on the upcoming mod for **Cru
 * [Waaq](https://github.com/fischyk/cattle-lords/wiki/waaq)
 
 
-**Event Groups:**
+**[Events](https://github.com/fischyk/cattle-lords/wiki/events):**
 
-* [Cattle Lord Events](https://github.com/fischyk/cattle-lords/wiki/events/cattle-lord-events)
+* [Cattle Lord Events](https://github.com/fischyk/cattle-lords/wiki/cattle-lord-events)
 
-* [Enkai Events](https://github.com/fischyk/cattle-lords/wiki/events/enkai-events)
+* [Enkai Events](https://github.com/fischyk/cattle-lords/wiki/enkai-events)
 
-* [Waaq Events](https://github.com/fischyk/cattle-lords/wiki/events/waaq-events)
+* [Waaq Events](https://github.com/fischyk/cattle-lords/wiki/waaq-events)
 
-* [Nilotic Events](https://github.com/fischyk/cattle-lords/wiki/events/nilotic-events)
+* [Nilotic Events](https://github.com/fischyk/cattle-lords/wiki/nilotic-events)
 
-* [Cushitic Events](https://github.com/fischyk/cattle-lords/wiki/events/cushitic-events)
+* [Cushitic Events](https://github.com/fischyk/cattle-lords/wiki/cushitic-events)
 
-* [Tuareg Events](https://github.com/fischyk/cattle-lords/wiki/events/tuareg-events)
+* [Tuareg Events](https://github.com/fischyk/cattle-lords/wiki/tuareg-events)

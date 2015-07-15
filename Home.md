@@ -1,36 +1,29 @@
 Welcome to the Cattle Lords Wiki! Here are details on the upcoming mod for **Crusader Kings II** (_Horse Lords_ Expansion).
 
 
-**Cultures:**
-
-_Nilotic Cultures:_
-
-* [Ateker](https://github.com/fischyk/cattle-lords/wiki/cultures/ateker)
-
-* [Maasai](https://github.com/fischyk/cattle-lords/wiki/cultures/maasai)
-
-* [Kalenjin](https://github.com/fischyk/cattle-lords/wiki/cultures/kalenjin)
-
-* [Lokop](https://github.com/fischyk/cattle-lords/wiki/cultures/lokop)
+**[Cultures](https://github.com/fischyk/cattle-lords/wiki/cultures):**
 
 
-_Cushitic Cultures:_
+* [Ateker](https://github.com/fischyk/cattle-lords/wiki/ateker)
 
-* [Beja](https://github.com/fischyk/cattle-lords/wiki/cultures/beja)
+* [Maasai](https://github.com/fischyk/cattle-lords/wiki/maasai)
 
-* [Oromo](https://github.com/fischyk/cattle-lords/wiki/cultures/oromo)
+* [Kalenjin](https://github.com/fischyk/cattle-lords/wiki/kalenjin)
+
+* [Lokop](https://github.com/fischyk/cattle-lords/wiki/lokop)
+
+* [Beja](https://github.com/fischyk/cattle-lords/wiki/beja)
+
+* [Oromo](https://github.com/fischyk/cattle-lords/wiki/oromo)
+
+* [Tuaregs](https://github.com/fischyk/cattle-lords/wiki/tuaregs)
 
 
-_Tuareg Cultures:_
+**[Religions](https://github.com/fischyk/cattle-lords/wiki/religions):**
 
-* [Tuaregs](https://github.com/fischyk/cattle-lords/wiki/cultures/tuaregs)
+* [Enkai](https://github.com/fischyk/cattle-lords/wiki/enkai)
 
-
-**Religions:**
-
-* [Enkai](https://github.com/fischyk/cattle-lords/wiki/religions/enkai)
-
-* [Waaq](https://github.com/fischyk/cattle-lords/wiki/religions/waaq)
+* [Waaq](https://github.com/fischyk/cattle-lords/wiki/waaq)
 
 
 **Event Groups:**

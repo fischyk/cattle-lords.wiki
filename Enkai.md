@@ -21,3 +21,9 @@
 * max_wives = 2
 
 * max_consorts = 5
+
+* allow_rivermovement = yes
+
+* female_temple_holders = yes
+
+* graphical_culture = africangfx

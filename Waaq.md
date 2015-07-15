@@ -16,7 +16,7 @@
 
 * evil_god_names = ENKAI
 
-* intermarry = miaphysite
+* intermarry = orthodox
 
 * max_wives = 1
 

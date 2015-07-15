@@ -8,4 +8,4 @@
 
 * Uses African Portraits
 
-* No penalty for killing Kalenjin characters.
+* Relations penalty with Kalenjin characters.
